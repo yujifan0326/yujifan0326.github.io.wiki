@@ -3,7 +3,7 @@
 
 ## 1# Targets of Subjects(Continue to update)
 
-Here is the targets of my subjects, where each item's properties are in the subsequent brackets, formed as (TargetName; DDL).
+Here are the targets of my subjects, where each item's properties are in the subsequent brackets, formed as (TargetName; DDL).
 		
 <font color=red>Red</font> targets are urgent while <font color=Blue>blue</font> ones are continuous.
 
@@ -51,11 +51,14 @@ Two Mood:
 
 ### Reading
 
-This plan will be updated in 2020.1.28.
+* Reading Vocabulary List Size: 1460/week = 208/day
+* TPO 1-7 摸底，每次一套的Reading 部分 
 
 ### Listening
 
-This plan will be updated in 2020.1.28.
+* Listening Vocabulary List Size: 27 Sections/week ≈ 4 Sections/day
+* TPO 1-7 摸底，每次一套的Listening 部分
+* Listening 部分每日一个精读 
 
 ### Speaking
 
@@ -90,6 +93,20 @@ Emotions:
 ## 6# Daily Plan
 
 * Work Day: When I have workload from Lab and my work issues
-	* Without break: 1-2 h (busy) / 1 + 3 = 5 h (carefree)
+	* Without break: 1-2 h (busy) / 1 + 3 = 4 h (carefree)
 * Vocation Day: When I have enough time at home/with my honey 
 	* Without break: 3 + 4 + 3 = 10 h
+
+## Sp# Today Schedule (2020.1.28)
+
+* Investigations for reading, listening and Plans for today (9:30-11:00)
+* Vocabulary (11:00-12:15)
+* Break(12:15-14:00)
+* Reading TPO1(14:00-15:30)
+* Review reading (15:30-16:30)
+* Mathematics (16:30-18:00)
+* Break (18:00-19:20)
+* Exercise and shower (19:20-20:30)
+* Listening (20:30-21:45)
+* Book Reading (22:00-23:30)
+* Sleep (24:00)
