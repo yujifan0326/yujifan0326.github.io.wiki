@@ -62,11 +62,12 @@ Two Mood:
 
 ### Speaking
 
-This plan will be updated in 2020.1.29.
+* Listening Vocabulary List Size: 21 Sections --> (200 per section) 1 section/day
+* TPO 1-7 的口语，主要注重快速成文
 
 ### Writing
 
-This plan will be updated in 2020.1.29.
+* Writing Vocabulary List Size: 32 pages --> 4 pages/day
 
 ## 3# Theories
 
@@ -97,16 +98,16 @@ Emotions:
 * Vocation Day: When I have enough time at home/with my honey 
 	* Without break: 3 + 4 + 3 = 10 h
 
-## Sp# Today Schedule (2020.1.28)
+## Sp# Today Schedule (2020.1.29)
 
-* Investigations for reading, listening and Plans for today (9:30-11:00)
-* Vocabulary (11:00-12:15)
+* Investigations for speaking, writting and Plans for today (8:50-10:30)
+* Vocabulary (10:30-12:15)
 * Break(12:15-14:00)
-* Reading TPO1(14:00-15:30)
-* Review reading (15:30-16:30)
-* Mathematics (16:30-18:00)
+* Speaking TPO1(14:00-15:30)
+* Review Speaking (15:30-16:30)
+* Mathematics (16:30-18:00) --> (Matrices)
 * Break (18:00-19:20)
 * Exercise and shower (19:20-20:30)
-* Listening (20:30-21:45)
+* Writing (20:30-21:45)
 * Book Reading (22:00-23:30)
 * Sleep (24:00)
