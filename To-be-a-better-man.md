@@ -98,16 +98,17 @@ Emotions:
 * Vocation Day: When I have enough time at home/with my honey 
 	* Without break: 3 + 4 + 3 = 10 h
 
-## Sp# Today Schedule (2020.1.29)
+## Sp# Today Schedule (2020.1.30)
 
-* Investigations for speaking, writting and Plans for today (8:50-10:30)
-* Vocabulary (10:30-12:15)
+* Plans for today (9:00-9:20)
+* Vocabulary (9:20-11:00)
+* TOP2 Reading (11:00-12:15)
 * Break(12:15-14:00)
 * Speaking TPO1(14:00-15:30)
 * Review Speaking (15:30-16:30)
-* Mathematics (16:30-18:00) --> (Matrices)
+* Mathematics (16:30-18:00)
 * Break (18:00-19:20)
 * Exercise and shower (19:20-20:30)
-* Writing (20:30-21:45)
+* Listening (20:30-21:45)
 * Book Reading (22:00-23:30)
 * Sleep (24:00)
