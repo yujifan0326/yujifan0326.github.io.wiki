@@ -100,12 +100,9 @@ Emotions:
 
 ## Sp# Today Schedule (2020.2.3)
 
-* Open Course (10:00-11:30)
-* Plans for today (11:30-12:00)
-* Vocabulary (14:00-15:30)
-* Reading TPO3 (15:50-16:50)
-* Reading Review (16:50-18:00)
-* Exercise(18:00-19:00)
-* Paper Review (19:00-21:00)
-* Book Reading (21:00-23:30)
+* Finish the Xiaomu Issues(8:50-10:30)
+* Reading the paper of Shaopeng(10:40-11:50)
+* Break(12:00-13:50)
+* Discussion with Lei Hou (14:00-16:00)
+* Continue on the 
 * Sleep (24:00)
