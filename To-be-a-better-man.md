@@ -100,9 +100,9 @@ Emotions:
 
 ## Sp# Today Schedule (2020.2.3)
 
-* Finish the Xiaomu Issues(8:50-10:30)
-* Reading the paper of Shaopeng(10:40-11:50)
-* Break(12:00-13:50)
-* Discussion with Lei Hou (14:00-16:00)
-* Continue on the 
-* Sleep (24:00)
+* Reading the paper of Shaopeng (18:00-18:30)
+* Phone call with family (18:30-19:00)
+* Meeting (19:00-20:00?)
+* Exercise (20:00-21:00)
+* Vocabulary (21:00-22:00)
+* Readings(Book & Paper) (22:00-Sleep)
