@@ -100,9 +100,9 @@ Emotions:
 
 ## Sp# Today Schedule (2020.2.3)
 
-* Reading the paper of Shaopeng (18:00-18:30)
-* Phone call with family (18:30-19:00)
-* Meeting (19:00-20:00?)
-* Exercise (20:00-21:00)
-* Vocabulary (21:00-22:00)
-* Readings(Book & Paper) (22:00-Sleep)
+* Break (13:00-14:00)
+* PPT Completion (14:00-17:00)
+* Appoint Yifan (Maybe 19:30-20:30)
+* Appoint Shaopeng (Maybe 20:30)
+* DKT Survey (17:30-19:30)
+* English Review (21:30-22:10)
