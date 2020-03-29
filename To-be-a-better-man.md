@@ -100,11 +100,11 @@ Emotions:
 
 ## Sp# Today Schedule (2020.3.29)
 
-* 9:30-11:00 Work on Rain Classes Paper (Method)
-* 11:00-11:40 Dubbing the video
+* 9:30-11:45 Work on Rain Classes Paper (Method)
 * 12:00-?     Meeting with Boss
 * Break
-* 14:00/14:30-16:00 Work on Rain Classes Paper (Method and Experiments)
+* 14:00/14:30-15:00 Dubbing the video.
+* 15:00-16:00 Work on Rain Classes Paper (Method and Experiments)
 * 16:00-17:00 Meeting with Ms Liu
 * 17:00-18:30 Meeting with Yuquan & Kaiyuan (MOOC KG)
 * 19:00/19:30-? Meeting with Yifan (Knowledge Tracing)
