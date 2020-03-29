@@ -98,11 +98,15 @@ Emotions:
 * Vocation Day: When I have enough time at home/with my honey 
 	* Without break: 3 + 4 + 3 = 10 h
 
-## Sp# Today Schedule (2020.2.3)
+## Sp# Today Schedule (2020.3.29)
 
-* Break (13:00-14:00)
-* PPT Completion (14:00-17:00)
-* Appoint Yifan (Maybe 19:30-20:30)
-* Appoint Shaopeng (Maybe 20:30)
-* DKT Survey (17:30-19:30)
-* English Review (21:30-22:10)
+* 9:30-11:00 Work on Rain Classes Paper (Method)
+* 11:00-11:40 Dubbing the video
+* 12:00-?     Meeting with Boss
+* Break
+* 14:00/14:30-16:00 Work on Rain Classes Paper (Method and Experiments)
+* 16:00-17:00 Meeting with Ms Liu
+* 17:00-18:30 Meeting with Yuquan & Kaiyuan (MOOC KG)
+* 19:00/19:30-? Meeting with Yifan (Knowledge Tracing)
+* 20:30?-Sleep Draft the outline of MOOC KG
+* Love you my bunny baby.
