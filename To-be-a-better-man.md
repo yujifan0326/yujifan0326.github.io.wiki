@@ -12,7 +12,7 @@ Here are the targets of my subjects, where each item's properties are in the sub
 * Computing Theory (Pytorch and graph theory, DDL:Mar 15th)
 * Reading (<font color=red>《METABOLIC GROWN THEORY》</font>, DDL:Feb 5th )
 * Exercise ( <font color=blue>Keeping fit </font>: Phrase One--Feb 14th )
-	* Weight: 70kg
+	* Weight: 66kg
 	* Arms: 55kg
 	* Abs: 40\*1 or 25\*2
 	* Shoulder: 50kg
@@ -98,8 +98,11 @@ Emotions:
 * Vocation Day: When I have enough time at home/with my honey 
 	* Without break: 3 + 4 + 3 = 10 h
 
-## Sp# Today Schedule (2020.4.6)
+## Sp# Today Schedule (2020.4.6-4.7)
 
 To do list:
 
-* PPT of KG group
+* PPT of KG group (3-4 hour) 4.6
+* PPT of Data Analysis (1 hour) 4.6
+* Data of competition
+* Discussion with Yiming
