@@ -98,11 +98,10 @@ Emotions:
 * Vocation Day: When I have enough time at home/with my honey 
 	* Without break: 3 + 4 + 3 = 10 h
 
-## Sp# Today Schedule (2020.4.6-4.7)
+## Sp# Today Schedule (2020.4.17)
 
 To do list:
 
-* PPT of KG group (3-4 hour) 4.6
-* PPT of Data Analysis (1 hour) 4.6
-* Data of competition
-* Discussion with Yiming
+* 修改MOOCCube的camera ready(调整图，调整数据表里的表，增加一些PRL部分的描写)(15:00-17:00)
+* 设计KT的 Schedule，看一下activities的数据(17:00-18:00)
+* 研究WWW的会议内容，调感兴趣的进行调研(18:00-19:30)
