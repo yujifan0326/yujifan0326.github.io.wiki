@@ -102,6 +102,4 @@ Emotions:
 
 To do list:
 
-* 修改MOOCCube的camera ready(调整图，调整数据表里的表，增加一些PRL部分的描写)(15:00-17:00)
-* 设计KT的 Schedule，看一下activities的数据(17:00-18:00)
-* 研究WWW的会议内容，调感兴趣的进行调研(18:00-19:30)
+* 思考和提交AI time的题目
